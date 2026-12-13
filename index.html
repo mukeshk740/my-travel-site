@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pahadi Trails | Himachal Tour Packages, Treks & Trips</title>
+  <meta name="description" content="Handcrafted Himachal Pradesh tour packages - Shimla, Manali, Spiti Valley, Dharamshala, Dalhousie and more. Best price, local experts, 24x7 support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a href="#" class="logo"><span class="logo-icon">⛰</span> <span class="brand-name">Pahadi Trails</span></a>
+      <nav class="nav" id="nav">
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Tour Packages</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#" class="btn btn-primary nav-cta js-call">📞 <span class="js-phone"></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Local experts · Since day one in the hills</p>
+      <h1>Discover the Magic of <span>Himachal</span></h1>
+      <p class="hero-sub">Snow peaks, apple orchards, monasteries and mountain roads. We plan it all so you can just enjoy the journey.</p>
+
+      <form class="search-box" id="searchForm">
+        <div class="field">
+          <label>Where to?</label>
+          <select id="searchDest">
+            <option value="">All destinations</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Travel date</label>
+          <input type="date" id="searchDate" />
+        </div>
+        <div class="field">
+          <label>Travellers</label>
+          <select id="searchPax">
+            <option>1 Adult</option><option selected>2 Adults</option><option>3 Adults</option>
+            <option>4 Adults</option><option>Family (2+2)</option><option>Group (6+)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">Search Tours</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS ===== -->
+  <section class="highlights">
+    <div class="container grid-3">
+      <div class="highlight"><div class="h-icon">🗺️</div><h3>25+ Destinations</h3><p>From Shimla's Mall Road to the remote villages of Spiti.</p></div>
+      <div class="highlight"><div class="h-icon">💰</div><h3>Best Price Promise</h3><p>Found it cheaper elsewhere? We'll match it, no questions asked.</p></div>
+      <div class="highlight"><div class="h-icon">🤝</div><h3>24×7 On-Trip Support</h3><p>A real person on call through your entire trip.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== DESTINATIONS ===== -->
+  <section class="section" id="destinations">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow dark">Explore</p>
+        <h2>Popular Destinations</h2>
+        <p>Pick a place. We'll show you the best ways to experience it.</p>
+      </div>
+      <div class="dest-grid" id="destGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PACKAGES ===== -->
+  <section class="section alt" id="packages">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow dark">Handpicked</p>
+        <h2>Trending Tour Packages</h2>
+        <p>All packages include hotels, private cab, sightseeing & breakfast. Fully customizable.</p>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="pkg-grid" id="pkgGrid"></div>
+      <p class="no-results hidden" id="noResults">No packages match. <a href="#contact">Ask us for a custom trip →</a></p>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section" id="why">
+    <div class="container why-wrap">
+      <div class="why-text">
+        <p class="eyebrow dark">Why travel with us</p>
+        <h2>We're locals. The mountains are home.</h2>
+        <p>We aren't a call centre reselling someone else's trips. Our team lives in Himachal and knows which road is closed this week, which homestay makes the best siddu, and where to catch the sunset without the crowds.</p>
+        <ul class="ticks">
+          <li>Verified hotels & homestays, personally inspected</li>
+          <li>Experienced hill drivers with clean, sanitised cabs</li>
+          <li>Transparent pricing, no hidden charges</li>
+          <li>Free itinerary changes up to 7 days before travel</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Plan My Trip</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="count" data-target="5000">0</span>+<p>Happy Travellers</p></div>
+        <div class="stat"><span class="count" data-target="1200">0</span>+<p>Tours Completed</p></div>
+        <div class="stat"><span class="count" data-target="25">0</span>+<p>Destinations</p></div>
+        <div class="stat"><span class="count" data-target="4.9" data-decimal="1">0</span>★<p>Average Rating</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section alt" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow dark">Reviews</p>
+        <h2>What Our Travellers Say</h2>
+      </div>
+      <div class="grid-3" id="reviewGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>Can't find the perfect trip?</h2>
+        <p>Tell us your dates and budget. We'll design a custom itinerary in 2 hours, free.</p>
+      </div>
+      <a href="#" class="btn btn-white btn-lg js-whatsapp">💬 Chat on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / ENQUIRY ===== -->
+  <section class="section" id="contact">
+    <div class="container contact-wrap">
+      <div class="contact-info">
+        <p class="eyebrow dark">Get in touch</p>
+        <h2>Need Help Planning?</h2>
+        <p>Fill in the form and our travel expert will get back to you within 30 minutes (9 AM to 9 PM).</p>
+        <div class="info-item">📞 <a href="#" class="js-call"><span class="js-phone"></span></a></div>
+        <div class="info-item">✉️ <a href="#" class="js-email"><span class="js-email-text"></span></a></div>
+        <div class="info-item">📍 <span class="js-address"></span></div>
+      </div>
+      <form class="enquiry" id="enquiryForm">
+        <h3>Send an Enquiry</h3>
+        <div class="row">
+          <input type="text" name="name" placeholder="Your name *" required />
+          <input type="tel" name="phone" placeholder="Phone / WhatsApp *" required pattern="[0-9+\s-]{10,15}" />
+        </div>
+        <div class="row">
+          <select name="package" id="enquiryPackage">
+            <option value="">Interested in…</option>
+          </select>
+          <input type="date" name="date" />
+        </div>
+        <div class="row">
+          <input type="number" name="adults" min="1" placeholder="Adults" />
+          <input type="number" name="children" min="0" placeholder="Children" />
+        </div>
+        <textarea name="message" rows="3" placeholder="Anything special? (honeymoon, budget, hotel type…)"></textarea>
+        <button type="submit" class="btn btn-primary btn-block">Send Enquiry via WhatsApp</button>
+        <p class="form-note">Your details are only used to plan your trip.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo light"><span class="logo-icon">⛰</span> <span class="brand-name">Pahadi Trails</span></a>
+        <p>Handcrafted Himachal holidays by people who call the mountains home.</p>
+      </div>
+      <div>
+        <h4>Top Tours</h4>
+        <a href="#packages">Shimla Manali Tour</a>
+        <a href="#packages">Spiti Valley Tour</a>
+        <a href="#packages">Dharamshala Dalhousie</a>
+        <a href="#packages">Kinnaur Kalpa</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#why">About Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#" id="termsLink">Terms & Cancellation</a>
+        <a href="#" id="creditsLink">Photo Credits</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="#" class="js-call"><span class="js-phone"></span></a></p>
+        <p><a href="#" class="js-email"><span class="js-email-text"></span></a></p>
+        <p class="js-address"></p>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> <span class="brand-name">Pahadi Trails</span>. All rights reserved.</div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="#" class="float-wa js-whatsapp" aria-label="Chat on WhatsApp">💬</a>
+
+  <!-- Package detail modal -->
+  <div class="modal hidden" id="modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
